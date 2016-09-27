@@ -49,9 +49,10 @@ motor_1:
   restore_defaults: false
   rotation: 1
 ```
-In this file are stored different futile variables, *if you want* you can delete all fields with name
-* **Store_in_EEPROM: false**
-* **restore_defaults: false**
+In this file are stored different futile variables, **if you want** you can delete all fields with name
+* Store_in_EEPROM: false
+* restore_defaults: false
+
 your cleaned configuration file will be the same look:
 ```
 motor_0:
