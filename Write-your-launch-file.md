@@ -1,4 +1,5 @@
-This is an example launch file for 
+This is an example launch file for your orbus_device. Detailed information are available in [example_robot](https://github.com/officinerobotiche/example_robot.git)
+
 ```xml
 <launch>
     <!-- Your script with your URDF file -->
