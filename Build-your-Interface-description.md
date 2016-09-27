@@ -55,8 +55,9 @@ In this file are stored different futile variables, *if you want* you can delete
 your cleaned configuration file will be the same look:
 ```
 motor_0:
-  bridge: {PWM_dead_zone: 0.0, PWM_frequency: 1, current_gain: 1.0, current_offset: 0.0, 
-    h_bridge_enable: 0, volt_gain: 1.0, volt_offset: 1.0}
+  bridge: {PWM_dead_zone: 0.0, PWM_frequency: 1, current_gain: 1.0,
+     current_offset: 0.0, h_bridge_enable: 0, volt_gain: 1.0, 
+     volt_offset: 1.0}
   diagnostic:
     current: {critical: 0.0, warning: 0.0}
     temperature: {critical: 0.0, warning: 0.0}
@@ -68,8 +69,9 @@ motor_0:
   ratio: 1.0
   rotation: 1
 motor_1:
-  bridge: {PWM_dead_zone: 0.0, PWM_frequency: 1, current_gain: 1.0, current_offset: 0.0, 
-    h_bridge_enable: 0, volt_gain: 1.0, volt_offset: 1.0}
+  bridge: {PWM_dead_zone: 0.0, PWM_frequency: 1, current_gain: 1.0,
+     current_offset: 0.0, h_bridge_enable: 0, volt_gain: 1.0, 
+     volt_offset: 1.0}
   diagnostic:
     current: {critical: 0.0, warning: 0.0}
     temperature: {critical: 0.0, warning: 0.0}
