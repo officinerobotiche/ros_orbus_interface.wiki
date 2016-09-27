@@ -1,7 +1,8 @@
 * [Home](Home)
 * [Installation](Installation)
-  * Build your yaml
-  * Build the launch file
+* [Run](Run)
+  * [Write yaml](Write-yaml)
+  * [Write launch](Write-launch)
 
 Libraries:
 * [OR_BUS_C](https://github.com/officinerobotiche/or_bus_c.X/wiki)
