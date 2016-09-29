@@ -9,6 +9,7 @@ rosparam dump unav.yaml /unav_interface
 now you can read a file with this structure:
 ```
 motor_0:
+  name_joint: motor_0
   Store_in_EEPROM: false
   bridge: {PWM_dead_zone: 0.0, PWM_frequency: 1, Store_in_EEPROM: false, current_gain: 1.0,
     current_offset: 0.0, h_bridge_enable: 0, restore_defaults: false, volt_gain: 1.0,
@@ -29,6 +30,7 @@ motor_0:
   restore_defaults: false
   rotation: 1
 motor_1:
+  name_joint: motor_1
   Store_in_EEPROM: false
   bridge: {PWM_dead_zone: 0.0, PWM_frequency: 1, Store_in_EEPROM: false, current_gain: 1.0,
     current_offset: 0.0, h_bridge_enable: 0, restore_defaults: false, volt_gain: 1.0,
@@ -56,6 +58,7 @@ In this file are stored different futile variables, **if you want** you can dele
 your cleaned configuration file will be the same look:
 ```
 motor_0:
+  name_joint: motor_0
   bridge: {PWM_dead_zone: 0.0, PWM_frequency: 1, current_gain: 1.0,
      current_offset: 0.0, h_bridge_enable: 0, volt_gain: 1.0, 
      volt_offset: 1.0}
@@ -70,6 +73,7 @@ motor_0:
   ratio: 1.0
   rotation: 1
 motor_1:
+  name_joint: motor_1
   bridge: {PWM_dead_zone: 0.0, PWM_frequency: 1, current_gain: 1.0,
      current_offset: 0.0, h_bridge_enable: 0, volt_gain: 1.0, 
      volt_offset: 1.0}
