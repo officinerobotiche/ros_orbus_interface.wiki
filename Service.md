@@ -44,7 +44,7 @@ Example: [1,0,1,1,1]
 ```
 
 # Motor control services
-** WILL BE IMPLEMENTED **
+**WILL BE IMPLEMENTED**
 
 With this service you can update the joints loaded in the unav interface or launch again the robot_description loader.
 ```bash
@@ -58,6 +58,7 @@ List of commands availabes:
 ```
 
 # Dynamic reconfigurator
+For all dynamic reconfigure used in the unav board generated this services. **This services are repeated for all joints**
 
 ```bash
 /<UNAV_PATH>/<JOINT_NAME>/emergency/set_parameters
