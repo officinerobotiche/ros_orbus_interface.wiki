@@ -21,22 +21,24 @@ In your shell you can read:
 [ INFO] [1477133594.845326652]: Started /unav_interface
 ```
 
-
-## ROS rqt
-Open another shell and run
+When the board is corrected initialized you can read something of this:
 ```bash
-rqt
+[ INFO] [1477140927.691826625]: -------------------------------------
+[ INFO] [1477140927.692275322]: ------------- UNAV_NODE -------------
+[ INFO] [1477140927.696952784]: Control:50Hz - Diagnostic:5Hz
+[ INFO] [1477140927.700173252]: Open Serial /dev/ttyUSB0:115200
+[ INFO] [1477140927.732635529]: GPIO configuration available.
+[ INFO] [1477140927.735649709]: Motor[0] name: left_joint
+[ INFO] [1477140927.919837484]: Motor[1] name: right_joint
+[ INFO] [1477140928.148333706]: Name board: uNAV - v0.6
+[ INFO] [1477140928.149955502]: /robot_description found! example parsed!
+[ INFO] [1477140928.150003014]: LOAD [left_joint] limits from URDF: |10| rad/s & |1| Nm
+[ INFO] [1477140928.157066295]: LOAD [right_joint] limits from URDF: |10| rad/s & |1| Nm
+[ INFO] [1477140928.203198683]: Started /unav
 ```
-and open the 
-You will be see a window with this look like
 
-
-## ROS param
-In another shell dump all variable
-```bash
-rosparam get /unav_interface
-```
-
-## ROS topic
-
-## ROS service
+This node have different topics, services and params read for more details this pages:
+* [Topics](Topics)
+* [Services](Services)
+* [Params](Params)
+* [Diagnostic](Diagnostic)
