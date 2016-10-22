@@ -23,6 +23,8 @@ The `/<UNAV_PATH>/system [orbus_interface/BoardTime]` show the information from 
 * Serial parsing
 * I2C
 
+**This message is updated in the *diagnostic* frequency loop**
+
 An example of a standard **system** message
 ```bash
 header: 
@@ -39,8 +41,26 @@ I2C: 0
 ```
 
 ## Peripherals
+The `/<UNAV_PATH>/peripheral [orbus_interface/Peripheral]` and `/<UNAV_PATH>/cmd_peripheral [orbus_interface/Peripheral]` show and control the gpio and other peripheral inside the board.
 
+**The *peripheral* message is updated in the *control* frequency loop**
+
+There are written inside an array the status of all IO available inside the board.
+* **0** for Low level voltage
+* **1** for High level voltage
+
+An example of a standard **Peripheral** message
+```bash
+header: 
+  seq: 12
+  stamp: 
+    secs: 1477137031
+    nsecs: 657112622
+  frame_id: ''
+gpio: [0, 0, 0, 0, 0, 0, 0, 0, 0]
+```
 # Motor control topics
+The unav_node print the status of control for all motors. Inside all topics are collected the information from motor status example: position, velocity, torque, current, pwm. In the *status* topic are showed the the diagnostic motor information, example: type of control running, Watt ...
 
 **For all *joints* are generated this topics:**
 ```bash
@@ -49,10 +69,42 @@ I2C: 0
  * /<UNAV_PATH>/<JOINT_NAME>/control   [orbus_interface/ControlStatus]
  * /<UNAV_PATH>/<JOINT_NAME>/measure   [orbus_interface/ControlStatus]
 ```
-
 ## Status
+The status message print the information of the motor, the type of control, Voltage in [V], Watt in [W] and the time of execution in [nS].
 
+**This message is updated in the *diagnostic* frequency loop**
+
+An example of status message is:
+```bash
+header: 
+  seq: 15162
+  stamp: 
+    secs: 1477137657
+    nsecs: 902507264
+  frame_id: ''
+state: Velocity control
+voltage: 10.563
+watt: 3.327
+time_execution: 18336
+temperature: 0.0
+```
 ## Reference, control and measure
+
+**This message is updated in the *control* frequency loop**
+
+```bash
+header: 
+  seq: 23
+  stamp: 
+    secs: 1477137945
+    nsecs: 140295213
+  frame_id: ''
+pwm: -4.443359375
+position: 0.0
+velocity: 0.0
+current: 1.753
+effort: 0.0
+```
 
 # Dynamic reconfigurator
 
