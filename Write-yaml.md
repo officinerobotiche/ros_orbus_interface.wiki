@@ -80,7 +80,8 @@ joint_0:
     temperature: {warning: 0.0, critical: 0.0, timeout: 100, autorestore: 0}
   emergency: {Bridge_off: 2.0, Slope_time: 1.0, Timeout: 100}
   encoder: {CPR: 1, channels: 2, position: 1, z_index: 0}
-  limits: {position: 6.28, velocity: 5.0, effort: 2.0, current: 2147483.647, PWM: 100.0}
+  limits: {position: 6.28, velocity: 5.0, effort: 2.0, 
+    current: 2147483.647, PWM: 100.0}
   pid:
     current: {Enable: false, Frequency: 1, Kaw: 0.0, Kp: 0.0, Ki: 0.0, Kd: 0.0}
     velocity: {Enable: false, Frequency: 1, Kaw: 0.0, Kp: 0.0, Ki: 0.0, Kd: 0.0}
@@ -97,7 +98,8 @@ joint_1:
     temperature: {warning: 0.0, critical: 0.0, timeout: 100, autorestore: 0}
   emergency: {Bridge_off: 2.0, Slope_time: 1.0, Timeout: 100}
   encoder: {CPR: 1, channels: 2, position: 1, z_index: 0}
-  limits: {position: 6.28, velocity: 5.0, effort: 2.0, current: 2147483.647, PWM: 100.0}
+  limits: {position: 6.28, velocity: 5.0, effort: 2.0,
+    current: 2147483.647, PWM: 100.0}
   pid:
     current: {Enable: false, Frequency: 1, Kaw: 0.0, Kp: 0.0, Ki: 0.0, Kd: 0.0}
     velocity: {Enable: false, Frequency: 1, Kaw: 0.0, Kp: 0.0, Ki: 0.0, Kd: 0.0}
