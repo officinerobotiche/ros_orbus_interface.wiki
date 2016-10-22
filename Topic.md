@@ -5,24 +5,26 @@ When the unav_node start more topics are launched. These can be divided into:
 
 ## Generic Topics
 
+**Publisher**
 ```bash
- * /unav/system [orbus_interface/BoardTime] 1 publisher
- * /unav/peripheral [orbus_interface/Peripheral] 1 publisher
+ * /<UNAV_PATH>/system     [orbus_interface/BoardTime]
+ * /<UNAV_PATH>/peripheral [orbus_interface/Peripheral]
 ```
+**Subscribers**
 ```bash
- * /unav/cmd_peripheral [orbus_interface/Peripheral] 1 subscriber
+ * /<UNAV_PATH>/cmd_peripheral [orbus_interface/Peripheral]
 ```
 
 ## Motor control Topics
 
 ```bash
- * /unav/right_joint/reference [orbus_interface/ControlStatus] 1 publisher
- * /unav/right_joint/control [orbus_interface/ControlStatus] 1 publisher
- * /unav/right_joint/measure [orbus_interface/ControlStatus] 1 publisher
+ * /<UNAV_PATH>/<JOINT_NAME>/status [orbus_interface/MotorStatus] 1 publisher
 ```
 
 ```bash
- * /unav/right_joint/status [orbus_interface/MotorStatus] 1 publisher
+ * /<UNAV_PATH>/<JOINT_NAME>/reference [orbus_interface/ControlStatus] 1 publisher
+ * /<UNAV_PATH>/<JOINT_NAME>/control [orbus_interface/ControlStatus] 1 publisher
+ * /<UNAV_PATH>/<JOINT_NAME>/measure [orbus_interface/ControlStatus] 1 publisher
 ```
 
 ## Dynamic reconfigurator
