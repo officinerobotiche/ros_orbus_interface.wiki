@@ -89,6 +89,12 @@ time_execution: 18336
 temperature: 0.0
 ```
 ## Reference, control and measure
+These topics show the information of the motor status, from reference inside the board, control and measure and  are updated this information:
+* PWM in **+/- 100% of value** [+/-100%]
+* Position in **radiant** [rad]
+* Velocity in **radiant to second** [rad/s]
+* Current in **Ampere** [A]
+* Effort in **Newton to meter** [Nm]
 
 **This message is updated in the *control* frequency loop**
 
