@@ -1,13 +1,22 @@
 When the unav_node start more topics are launched. These can be divided into:
-* Dynamic reconfigurator topics
 * Generic topics
 * Motor control topics
+* Dynamic reconfigurator topics
+
+## Generic Topics
+
+
+
+## Motor control Topics
+
 
 ## Dynamic reconfigurator
 
 In Booth for all dynamic reconfigure this node build one *[dynamic_reconfigure/ConfigDescription]* and one *[dynamic_reconfigure/Config]* publisher.
 
-This topics are required to updated update all paramaters with [Dynamic reconfigurator](http://wiki.ros.org/dynamic_reconfigure) interface
+This topics are required to updated update all paramaters with [Dynamic reconfigurator](http://wiki.ros.org/dynamic_reconfigure) interface.
+
+**For all *joint* are generated this topics**
 
 ```bash
  * /<UNAV_PATH>/<JOINT_NAME>/emergency/parameter_descriptions
@@ -37,7 +46,3 @@ This topics are required to updated update all paramaters with [Dynamic reconfig
  * /<UNAV_PATH>/<JOINT_NAME>/limits/parameter_descriptions
  * /<UNAV_PATH>/<JOINT_NAME>/limits/parameter_updates
 ```
-
-## Generic Topics
-
-## Motor control Topics
